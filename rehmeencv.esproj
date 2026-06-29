@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.VisualStudio.JavaScript.Sdk/1.0.5277448">
+	<PropertyGroup>
+		<!-- Tells VS to let NPM handle the startup command -->
+		<StartupCommand>npm run dev</StartupCommand>
+		<JavaScriptTestRoot>src\</JavaScriptTestRoot>
+		<JavaScriptTestFramework>Jest</JavaScriptTestFramework>
+		<!-- Force Visual Studio to look at Vite's default port instead of assigning 56200 -->
+		<DevServerPort>5173</DevServerPort>
+	</PropertyGroup>
+
+</Project>
